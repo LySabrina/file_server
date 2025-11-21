@@ -1,0 +1,13 @@
+{
+    "compilerOptions": {
+        "target": "es6",
+        "baseUrl": ".", // directory where to resolve non-relative paths
+        "paths": { // specify alias pathing based on from where baseUrl starts off from
+            "src/*" : ["./src/*"]
+        },
+        "module": "es2022", // how your compiler compiles import statements
+        "moduleResolution": "node", // how your compiler tries to find modules(files) ex. commonjs or node
+        "strict": true
+    },
+    "include": ["./src/**/*", "./tests/**/*"] // specify what paths the compiler should look at to compile
+}   
